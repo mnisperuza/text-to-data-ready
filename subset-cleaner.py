@@ -38,10 +38,12 @@ for i in range(scope):
     #SAVE FINAL FILES AS .TXT
     with open(f"ready: {i+1}.txt", "w", encoding="utf-8") as f:
         f.write(" ".join(split_whitesp))
+    break
 
     #ADD FINAL RESULT OF EACH FILE TO THE VOCABULARY TABLE (FOR THE VOCAB MAP USING COLLECTOR.COUNTER())
+
     vocab_table.update(split_whitesp)
- #
+
 word_to_id = {"<unk>": 0}
 for idx, (word, count) in enumerate(vocab_table.most_common(), start=1):
         word_to_id[word] = idx
