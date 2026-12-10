@@ -1,0 +1,5 @@
+Glycogenesis is the metabolic process of synthesizing glycogen from excess glucose molecules for energy storage in liver and muscle cells. 
+The pathway begins when hexokinase or glucokinase phosphorylates free glucose into glucose-6-phosphate using one molecule of ATP. 
+Next, phosphoglucomutase isomerizes glucose-6-phosphate into glucose-1-phosphate. 
+UDP-glucose pyrophosphorylase then converts glucose-1-phosphate and UTP into UDP-glucose, releasing pyrophosphate. 
+Finally, the enzyme glycogen synthase catalyzes the transfer of the glucosyl group from UDP-glucose to the non-reducing end of a growing glycogen chain via an alpha-1,4-glycosidic bond.
